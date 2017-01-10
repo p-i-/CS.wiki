@@ -12,6 +12,7 @@ http://www.cie.org.uk/programmes-and-qualifications/cambridge-international-as-a
  - Remote FS / Digital ocean / LinuxBox / Webserver / FTP
  - Python / Julia / Project Euler
  - LISP / SICP
+ - GL Cube-Rotate
 
 
 # Assembler
