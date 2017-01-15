@@ -1,6 +1,8 @@
-# Syllabus
+[Syllabus](http://www.cie.org.uk/programmes-and-qualifications/cambridge-international-as-and-a-level-computer-science-9608/)
 
-http://www.cie.org.uk/programmes-and-qualifications/cambridge-international-as-and-a-level-computer-science-9608/
+[Coursebook PDF](https://www.gceguide.xyz/files/e-books/a-level/Cambridge%20International%20AS%20and%20A%20Level%20Computer%20Science%20Coursebook.pdf)
+
+[Exam dates](http://www.cie.org.uk/images/340758-june-2017-timetable-uk.pdf): 19 & 22 May
 
 
 # Project ideas
@@ -22,3 +24,12 @@ http://www.nand2tetris.org/ -- "Building a Modern Computer from First Principles
 http://www.avr-asm-tutorial.net/avr_en/index.html
 
 http://www.avr-asm-download.de/beginner_en.pdf -- 70 pages PDF
+
+http://www.thegeekstuff.com/2011/10/c-program-to-an-executable/
+
+# Flip Flop
+
+http://electronics.stackexchange.com/questions/21887/difference-between-latch-and-flip-flop
+
+https://www.youtube.com/watch?v=HZg7fNu-l24
+
