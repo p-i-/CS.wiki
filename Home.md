@@ -33,3 +33,9 @@ http://electronics.stackexchange.com/questions/21887/difference-between-latch-an
 
 https://www.youtube.com/watch?v=HZg7fNu-l24
 
+
+[Logisim](https://sourceforge.net/projects/circuit/)
+[Linux Kernel 2.4 Internals](http://www.tldp.org/LDP/lki/lki.pdf)
+https://www.tutorialspoint.com/data_structures_algorithms/linked_list_program_in_c.htm
+
+http://ideone.com/4hUEDe <-- C bits (for Jake)
